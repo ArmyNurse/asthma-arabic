@@ -1,0 +1,10 @@
+[[headers]]
+  for = "*.apk"
+  [headers.values]
+    Content-Type = "application/vnd.android.package-archive"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "*.{jpg,png,gif,svg,ico}"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
